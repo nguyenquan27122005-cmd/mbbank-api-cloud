@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+tests/
+keepalive-worker/
+START_AND_LOGIN.ps1
+START_AND_LOGIN.bat
+COPY_RENDER_ENV.ps1
+SWITCH_TO_RENDER.ps1
+DEPLOY_RENDER_FREE_24_7.md
+cf-keepalive-worker.js
+.git/

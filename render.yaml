@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: mbbank-api-cloud
+    runtime: docker
+    region: singapore
+    plan: free
+    healthCheckPath: /health/live
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: LOG_LEVEL
+        value: INFO
+      - key: POLL_INTERVAL_SEC
+        value: "12"
+      - key: POLL_BOOST_INTERVAL_SEC
+        value: "4"
+      - key: POLL_NOW_MIN_GAP_SEC
+        value: "2"
+      - key: LOOKBACK_DAYS
+        value: "1"
+      - key: MB_CAPTCHA_RETRY_TIMES
+        value: "4"
+      - key: MB_ENCRYPTION_BACKEND
+        value: native
+      - key: BANK_API_KEY
+        sync: false
+      - key: MB_MANAGEMENT_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: MB_USERNAME
+        sync: false
+      - key: MB_PASSWORD
+        sync: false
+      - key: MB_ACCOUNT_NO
+        sync: false
+      - key: WEBHOOK_URL
+        sync: false
+      - key: WEBHOOK_TOKEN
+        sync: false
+      - key: MB_PROXY_URL
+        sync: false

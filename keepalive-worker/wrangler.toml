@@ -1,0 +1,11 @@
+name = "mbbank-api-keepalive"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+[vars]
+# Replaced automatically by SWITCH_TO_RENDER.ps1 before deploy
+TARGET_URL = "https://REPLACE_WITH_YOUR_APP.onrender.com/health/live"
